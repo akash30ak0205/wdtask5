@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Capstone Sample — Capstone Store</title>
+  <meta name="description" content="Sample responsive, optimized web app demonstrating performance and cross-browser compatibility.">
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+  <style>
+    /* tiny critical CSS to avoid FOIT */
+    html{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;}
+    body{margin:0;background:#f7f9fb;color:#08212a}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>Capstone Store</h1>
+      <nav class="main-nav">
+        <button id="menuToggle" aria-expanded="false">☰ Menu</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h2>Final Project Demo — Optimized & Responsive</h2>
+      <p>Shows lazy-loading images, responsive grid, and minimal JS for interactivity.</p>
+    </section>
+
+    <section class="products" aria-label="Products">
+      <!-- Product cards demonstrate responsive layout + lazy images -->
+      <article class="card">
+        <img loading="lazy" data-src="https://picsum.photos/seed/p1/600/400" alt="Product 1" class="lazy">
+        <h3>Product One</h3>
+        <p>Lightweight product description for demo purposes.</p>
+        <button class="buy">Buy</button>
+      </article>
+      <article class="card">
+        <img loading="lazy" data-src="https://picsum.photos/seed/p2/600/400" alt="Product 2" class="lazy">
+        <h3>Product Two</h3>
+        <p>Another demo product with optimized loading.</p>
+        <button class="buy">Buy</button>
+      </article>
+      <article class="card">
+        <img loading="lazy" data-src="https://picsum.photos/seed/p3/600/400" alt="Product 3" class="lazy">
+        <h3>Product Three</h3>
+        <p>Responsive card layout adjusts across devices.</p>
+        <button class="buy">Buy</button>
+      </article>
+      <article class="card">
+        <img loading="lazy" data-src="https://picsum.photos/seed/p4/600/400" alt="Product 4" class="lazy">
+        <h3>Product Four</h3>
+        <p>Images are fetched only when needed.</p>
+        <button class="buy">Buy</button>
+      </article>
+      <article class="card">
+        <img loading="lazy" data-src="https://picsum.photos/seed/p5/600/400" alt="Product 5" class="lazy">
+        <h3>Product Five</h3>
+        <p>Simple and accessible markup.</p>
+        <button class="buy">Buy</button>
+      </article>
+      <article class="card">
+        <img loading="lazy" data-src="https://picsum.photos/seed/p6/600/400" alt="Product 6" class="lazy">
+        <h3>Product Six</h3>
+        <p>Works across modern browsers and mobile.</p>
+        <button class="buy">Buy</button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Built for a capstone: performance, responsiveness, compatibility.</div>
+  </footer>
+</body>
+</html>
